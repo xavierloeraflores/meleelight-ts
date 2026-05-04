@@ -1,0 +1,52 @@
+{
+  "name": "meleelight-ts",
+  "version": "0.1.0",
+  "description": "Melee Light",
+  "private": true,
+  "main": ".vite/build/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "npm run typecheck && NODE_OPTIONS=--max-old-space-size=8192 vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src server electron tests *.ts *.js --max-warnings=0",
+    "format": "prettier --write .",
+    "test": "vitest run tests/unit",
+    "test:e2e": "playwright test tests/e2e",
+    "test:visual": "playwright test tests/visual",
+    "server:dev": "tsx watch server/room-server.ts",
+    "server:start": "tsx server/room-server.ts",
+    "electron:dev": "electron-forge start",
+    "electron:make": "NODE_OPTIONS=--max-old-space-size=8192 electron-forge make"
+  },
+  "dependencies": {
+    "howler": "^2.2.4",
+    "jquery": "^4.0.0",
+    "localforage": "^1.10.0",
+    "pako": "^2.1.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^7.8.1",
+    "@electron-forge/maker-deb": "^7.8.1",
+    "@electron-forge/maker-rpm": "^7.8.1",
+    "@electron-forge/maker-squirrel": "^7.8.1",
+    "@electron-forge/maker-zip": "^7.8.1",
+    "@electron-forge/plugin-vite": "^7.8.1",
+    "@eslint/js": "^9.18.0",
+    "@playwright/test": "^1.49.1",
+    "@types/howler": "^2.2.12",
+    "@types/node": "^22.10.5",
+    "@types/pako": "^2.0.3",
+    "@types/ws": "^8.5.13",
+    "electron": "^33.3.1",
+    "eslint": "^9.18.0",
+    "prettier": "^3.4.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.20.0",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}

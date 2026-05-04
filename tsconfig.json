@@ -1,0 +1,43 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "types": ["node", "vite/client", "vitest/globals"],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@server/*": ["server/*"],
+      "characters/*": ["src/runtime/characters/*"],
+      "input/*": ["src/runtime/input/*"],
+      "main/*": ["src/runtime/main/*"],
+      "menus/*": ["src/runtime/menus/*"],
+      "physics/*": ["src/runtime/physics/*"],
+      "settings": ["src/runtime/settings"],
+      "stages/*": ["src/runtime/stages/*"],
+      "target/*": ["src/runtime/target/*"]
+    }
+  },
+  "include": [
+    "src",
+    "server",
+    "electron",
+    "tests",
+    "vite.config.ts",
+    "vite.*.config.ts",
+    "forge.config.ts",
+    "eslint.config.js"
+  ],
+  "references": []
+}
